@@ -1,0 +1,57 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/
+out/
+*.pt
+
+# ATLAS scientific datasets
+data/
+out/
+datasets/
+checkpoints/
+models/
+
+# Scientific data and model weights
+*.h5
+*.hdf5
+*.hdf
+*.nc
+*.npz
+*.npy
+*.tif
+*.tiff
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.part
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Operating system and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and archives
+*.log
+*.zip
+*.tar
+*.gz
+
