@@ -7,7 +7,7 @@ import numpy as np
 import torch
 from scipy.spatial import cKDTree
 
-from atlas.benchmark import (
+from atlas.spatial_baselines import (
     spherical_xyz,
     arc_distance,
     spatial_baselines,
@@ -15,7 +15,7 @@ from atlas.benchmark import (
     evaluate
 )
 
-from atlas.hybrid import (
+from atlas.graph_neural_field import (
     build_episode,
     train_model,
     tensor

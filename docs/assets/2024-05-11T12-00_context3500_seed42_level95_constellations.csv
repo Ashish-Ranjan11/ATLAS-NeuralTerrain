@@ -1,0 +1,3 @@
+gnss_type,observations,distinct_satellites
+GLONASS,15965,21
+GPS,28384,31

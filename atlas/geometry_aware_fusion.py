@@ -7,13 +7,13 @@ import torch
 from torch import nn
 from scipy.spatial import cKDTree
 
-from atlas.benchmark import (
+from atlas.spatial_baselines import (
     spatial_baselines, arc_distance, evaluate
 )
 
-from atlas.hybrid import train_model
+from atlas.graph_neural_field import train_model
 
-from atlas.crossdate import (
+from atlas.temporal_generalization import (
     maps, coordinates, station_context,
     observation_split, prepare,
     training_episodes
@@ -422,7 +422,7 @@ for lat, lon, values, time in maps("test"):
             "ContextField": experts[:, 1],
             "SolarGraph": experts[:, 2],
             "EqualFusion": experts.mean(axis=1),
-            "ATLAS_v2": adaptive
+            "GeometryAwareFusion": adaptive
         }
 
         print(f"\n{time} | {mode}")

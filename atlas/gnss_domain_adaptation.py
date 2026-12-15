@@ -7,15 +7,15 @@ import torch
 from scipy.spatial import cKDTree
 from torch.nn import functional as F
 
-from atlas.benchmark import (
+from atlas.spatial_baselines import (
     spherical_xyz,
     spatial_baselines,
     evaluate,
     arc_distance
 )
 
-from atlas.crossdate import prepare
-from atlas.hybrid import Atlas
+from atlas.temporal_generalization import prepare
+from atlas.graph_neural_field import Atlas
 
 DATA = Path("out/gnss/real_los")
 OUT = Path("out/gnss/direct_training")

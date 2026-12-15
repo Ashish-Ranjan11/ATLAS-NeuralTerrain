@@ -6,7 +6,7 @@ import pandas as pd
 import torch
 from scipy.spatial import cKDTree
 
-from atlas.benchmark import (
+from atlas.spatial_baselines import (
     spherical_xyz,
     spatial_baselines,
     train_neural,
@@ -14,8 +14,8 @@ from atlas.benchmark import (
     arc_distance
 )
 
-from atlas.hybrid import Atlas
-from atlas.crossdate import prepare
+from atlas.graph_neural_field import Atlas
+from atlas.temporal_generalization import prepare
 
 OUT = Path("out/gnss")
 OUT.mkdir(parents=True, exist_ok=True)

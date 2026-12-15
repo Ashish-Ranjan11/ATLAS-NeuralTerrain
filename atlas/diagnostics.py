@@ -1,8 +1,8 @@
 import numpy as np
 import torch
 
-from atlas.benchmark import load_data, evaluate
-from atlas.hybrid import Atlas, build_episode
+from atlas.spatial_baselines import load_data, evaluate
+from atlas.graph_neural_field import Atlas, build_episode
 
 for domain in ["vtec", "terrain"]:
 

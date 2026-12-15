@@ -1,0 +1,5 @@
+date,condition,evaluated_cases,possible_cases
+2024-03-17,reference,42,72
+2024-03-24,storm_period,42,72
+2024-10-10,storm_period,40,72
+2024-10-13,reference,42,72

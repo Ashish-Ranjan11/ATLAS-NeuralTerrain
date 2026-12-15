@@ -8,7 +8,7 @@ from torch import nn
 from torch.nn import functional as F
 from scipy.spatial import cKDTree
 
-from atlas.benchmark import (
+from atlas.spatial_baselines import (
     load_data,
     make_split,
     arc_distance,

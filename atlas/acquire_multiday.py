@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 from atlas.ionex import read_ionex
-from atlas.stage1 import download
+from atlas.data_preparation import download
 
 TRAIN_DATES = [
     date(2024, 1, 1) + timedelta(days=i)

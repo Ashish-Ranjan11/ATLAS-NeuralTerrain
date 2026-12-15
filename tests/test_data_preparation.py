@@ -4,7 +4,7 @@ import numpy as np
 import rasterio
 from rasterio.transform import from_origin
 from atlas.ionex import read_ionex
-from atlas.stage1 import stations, terrain
+from atlas.data_preparation import stations, terrain
 
 
 def record(value,label): return f'{value:<60}{label}\n'
