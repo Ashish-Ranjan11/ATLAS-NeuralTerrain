@@ -1,0 +1,17 @@
+context,frame,alpha,reason,cases
+500,geographic,0.25,validated_temporal_gain,1
+500,geographic,0.5,validated_temporal_gain,2
+500,geographic,0.75,validated_temporal_gain,2
+500,geographic,1.0,validated_temporal_gain,4
+500,solar,0.25,validated_temporal_gain,3
+500,solar,0.5,validated_temporal_gain,6
+500,solar,0.75,validated_temporal_gain,2
+500,solar,1.0,validated_temporal_gain,4
+500,spatial,0.0,no_consistent_gain,47
+3500,geographic,0.5,validated_temporal_gain,2
+3500,geographic,1.0,validated_temporal_gain,2
+3500,solar,0.25,validated_temporal_gain,1
+3500,solar,0.5,validated_temporal_gain,4
+3500,solar,0.75,validated_temporal_gain,2
+3500,solar,1.0,validated_temporal_gain,2
+3500,spatial,0.0,no_consistent_gain,58

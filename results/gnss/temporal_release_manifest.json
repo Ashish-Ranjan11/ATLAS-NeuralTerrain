@@ -1,0 +1,113 @@
+{
+  "source": "local completed benchmark CSVs",
+  "artifacts": {
+    "results/gnss/spatiotemporal_reconstruction/overall_summary.csv": {
+      "sha256": "0029fee9e249e2564f3838fbff45b5433214018db4df091a177c88f7f820a79c",
+      "bytes": 1477
+    },
+    "results/gnss/spatiotemporal_reconstruction/daily_summary.csv": {
+      "sha256": "a4c8de5b17ac98a80982fd7d00711a4fed08a39bde929dcd108b0b5617320141",
+      "bytes": 7544
+    },
+    "results/gnss/spatiotemporal_reconstruction/condition_summary.csv": {
+      "sha256": "a56c64a62bbe89e6d2d94f2b40762e770cacb8d5353da6de66b04390ef8837f8",
+      "bytes": 4594
+    },
+    "results/gnss/spatiotemporal_reconstruction/regional_summary.csv": {
+      "sha256": "cae00e13bfb70db08a2f3439f3228096a4cad8d94d0c4b5f43fb8d1d116bbabf",
+      "bytes": 4497
+    },
+    "results/gnss/spatiotemporal_reconstruction/results.csv": {
+      "sha256": "f9ba174ccfc6be6edc729cf044c9f7a33ea6d5c6af835487f01299473be8b150",
+      "bytes": 171745
+    },
+    "results/gnss/spatiotemporal_reconstruction/calibration_results.csv": {
+      "sha256": "219b2c21f362c49692b5f5b93d2a2ec24ee9b8869a6d54a4ae63e5c632f90b92",
+      "bytes": 51757
+    },
+    "results/gnss/spatiotemporal_reconstruction/calibration_summary.csv": {
+      "sha256": "820f3bda3c278b26002f4c40216d61499741074b35425e42da0f077a29b3135a",
+      "bytes": 811
+    },
+    "results/gnss/spatiotemporal_reconstruction/configuration.json": {
+      "sha256": "f0391ac9ae381b798cbdce1e1e461e9f02995af675fed6dda484921879054dd1",
+      "bytes": 732
+    },
+    "results/gnss/spatiotemporal_reconstruction/paired_comparisons.csv": {
+      "sha256": "1b2d04fb078a1068c023f228e743ea6e66fb8034c10a24028a5a92b6722d1667",
+      "bytes": 28116
+    },
+    "results/gnss/adaptive_temporal_fusion/overall_summary.csv": {
+      "sha256": "aef18d0cbc7c8654ce173eef9aa8638541a04107b39c38e8ccd4706f697cdb7f",
+      "bytes": 1713
+    },
+    "results/gnss/adaptive_temporal_fusion/daily_summary.csv": {
+      "sha256": "d4aa697dd1b3f70af8e870de84c2939bbccf2dbf78cbec95b659fd8ab446e600",
+      "bytes": 8842
+    },
+    "results/gnss/adaptive_temporal_fusion/condition_summary.csv": {
+      "sha256": "496052071d94e146972f3744d85cc22f0ac8edefb8d4e0d78dd0e8891d06357e",
+      "bytes": 5375
+    },
+    "results/gnss/adaptive_temporal_fusion/regional_summary.csv": {
+      "sha256": "f9fff477c7f840dc121748f214b10f8257ab78b2bc9e24f26d81921919a893ab",
+      "bytes": 5263
+    },
+    "results/gnss/adaptive_temporal_fusion/results.csv": {
+      "sha256": "155618a11c824f80b4b11bb2fcfcac4afeb03358c8a7d79f794b7d894eabf94c",
+      "bytes": 196604
+    },
+    "results/gnss/adaptive_temporal_fusion/gate_decisions.csv": {
+      "sha256": "6fe7318663fa2cb2fe165c3cddc76a01bd4c13a344f41d4a1526780b8131d39d",
+      "bytes": 24963
+    },
+    "results/gnss/adaptive_temporal_fusion/gate_summary.csv": {
+      "sha256": "5d8084a617825af7e11a4b8eed798ad2db8ea09e69de0f893e12c75e5cbe4394",
+      "bytes": 712
+    },
+    "results/gnss/adaptive_temporal_fusion/configuration.json": {
+      "sha256": "0f3eb6c386d032cf1f8a3e232d5da6359cc0bd8539e34f9bafa7fc4163f46b2a",
+      "bytes": 762
+    },
+    "results/gnss/adaptive_temporal_fusion/paired_comparisons.csv": {
+      "sha256": "0ed257042b734eb417f91e4c83d9ed17aaab3f514aa82b1c4c92f2f722eeb52b",
+      "bytes": 32770
+    },
+    "results/gnss/spatiotemporal_uncertainty/overall_summary.csv": {
+      "sha256": "df558c62e16b42e67eca9c899c92ebf56d270b3f7290de74719ff31138134aa5",
+      "bytes": 8900
+    },
+    "results/gnss/spatiotemporal_uncertainty/daily_summary.csv": {
+      "sha256": "4f96c5229f0a9dcecc8e6015ee5e08c58d59ac4fac6d2ef71853ba1faa4d5da3",
+      "bytes": 45819
+    },
+    "results/gnss/spatiotemporal_uncertainty/condition_summary.csv": {
+      "sha256": "5ae90b07542fcdfb0b6098475e44ce4f22b15d0081da7693bcc6f3cb40943298",
+      "bytes": 27880
+    },
+    "results/gnss/spatiotemporal_uncertainty/regional_summary.csv": {
+      "sha256": "3f071a6cb47638dbd15f20196c4e63fcd0e7882f6c1d3cdf4162963e5c5df80e",
+      "bytes": 26249
+    },
+    "results/gnss/spatiotemporal_uncertainty/case_interval_metrics.csv": {
+      "sha256": "ba80812ca510283168b0eb44a949022fc3dfd39c692346ed697747d8330db651",
+      "bytes": 583597
+    },
+    "results/gnss/spatiotemporal_uncertainty/interval_calibration.csv": {
+      "sha256": "ddd737b3884f1ed8182107172b8a4dc947ead9bed29fee1e9d80156b6fe8b39d",
+      "bytes": 12549
+    },
+    "results/gnss/spatiotemporal_uncertainty/configuration.json": {
+      "sha256": "4910d19603486233dab8cda26e5af59b887c6924fdfbeac8eb994124687ceb1f",
+      "bytes": 804
+    },
+    "docs/assets/temporal_reconstruction_rmse.png": {
+      "sha256": "bfb7cc49ddef65d1cf8b1e9b6f0b501655b5f4630cc1f3e46a7f55c8130c3afe",
+      "bytes": 84796
+    },
+    "docs/assets/spatiotemporal_interval_tradeoff.png": {
+      "sha256": "5f85bdcf3e482f9c7770d4211b817e00308d224d9bf4f8cfe968bc2b5f0143ed",
+      "bytes": 111725
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "calibration_date": "2024-05-10",
+  "lag_hours": 2,
+  "current_context_budgets": [
+    500,
+    3500
+  ],
+  "prior_context_budgets": [
+    500,
+    3500
+  ],
+  "spatial_scale_km": 1200,
+  "spatial_nugget": 0.1,
+  "seed": 42,
+  "region_radius_km": 750,
+  "selected": {
+    "500": {
+      "frame": "geographic",
+      "alpha": 0.75,
+      "calibration_rmse": 2.9681722603048293,
+      "cases": 14
+    },
+    "3500": {
+      "frame": "solar",
+      "alpha": 0.25,
+      "calibration_rmse": 2.9886800977002954,
+      "cases": 14
+    }
+  },
+  "evaluation_dates": {
+    "2024-05-11": "development",
+    "2024-03-17": "reference",
+    "2024-03-24": "storm_period",
+    "2024-10-10": "storm_period",
+    "2024-10-13": "reference"
+  }
+}
